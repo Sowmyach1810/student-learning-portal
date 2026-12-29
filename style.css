@@ -1,0 +1,201 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f5fa;
+    color: #26334d;
+    line-height: 1.6;
+}
+
+header {
+    background: #263b70;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+nav {
+    background: #192b55;
+    padding: 14px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.container {
+    width: 92%;
+    max-width: 1100px;
+    margin: 25px auto;
+}
+
+section {
+    background: white;
+    padding: 24px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #263b70;
+    margin-bottom: 16px;
+}
+
+.hero {
+    text-align: center;
+    background: #e4eaff;
+    padding: 40px 20px;
+}
+
+.hero h2 {
+    font-size: 28px;
+}
+
+.filters {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccd3df;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.course-card {
+    border: 1px solid #dce2ed;
+    border-radius: 10px;
+    padding: 18px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.course-card h3 {
+    color: #263b70;
+}
+
+.course-card p {
+    color: #596579;
+}
+
+.category {
+    display: inline-block;
+    background: #e4eaff;
+    color: #263b70;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    width: fit-content;
+}
+
+button {
+    background: #263b70;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    padding: 11px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+button:hover {
+    background: #405b9a;
+}
+
+.secondary {
+    background: #707b8e;
+    margin-left: 8px;
+}
+
+.details[hidden] {
+    display: none;
+}
+
+.dashboard-item {
+    border: 1px solid #dce2ed;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #e2e6ef;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: #3a9b75;
+    transition: width 0.3s;
+}
+
+.empty {
+    color: #777;
+    text-align: center;
+    padding: 20px;
+}
+
+footer {
+    background: #263b70;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    section {
+        padding: 17px;
+    }
+
+    .filters {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 23px;
+    }
+}
