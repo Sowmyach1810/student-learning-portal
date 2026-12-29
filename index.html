@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore courses, enroll in learning programs and track your learning progress.">
+    <title>Student Learning Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>LearnHub</h1>
+    <p>Your Learning Journey Starts Here</p>
+</header>
+
+<nav>
+    <a href="#courses">Courses</a>
+    <a href="#dashboard">My Dashboard</a>
+</nav>
+
+<main class="container">
+
+    <section class="hero">
+        <h2>Welcome to LearnHub</h2>
+        <p>Discover courses, learn new skills and track your progress.</p>
+    </section>
+
+    <section id="courses">
+        <h2>Explore Courses</h2>
+
+        <div class="filters">
+            <input type="search" id="searchInput" placeholder="Search courses...">
+
+            <select id="categoryFilter">
+                <option value="All">All Categories</option>
+                <option value="Programming">Programming</option>
+                <option value="Design">Design</option>
+                <option value="Business">Business</option>
+                <option value="Data Science">Data Science</option>
+            </select>
+        </div>
+
+        <div id="courseList" class="course-grid"></div>
+    </section>
+
+    <section id="courseDetails" class="details" hidden>
+        <h2>Course Details</h2>
+        <div id="detailsContent"></div>
+        <button id="enrollButton">Enroll Now</button>
+        <button id="closeDetails" class="secondary">Close</button>
+    </section>
+
+    <section id="dashboard">
+        <h2>Student Dashboard</h2>
+        <p id="enrolledCount">Enrolled Courses: 0</p>
+        <div id="dashboardList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>LearnHub | Student Learning Portal</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
